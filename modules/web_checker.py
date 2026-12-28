@@ -62,5 +62,6 @@ def check_headers():
         print("Error:", error)
 
 
-if _name_ == "_main_":
+if __name__ == "__main__":
+
     check_headers()

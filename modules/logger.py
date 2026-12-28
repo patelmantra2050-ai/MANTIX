@@ -3,7 +3,7 @@ from pathlib import Path
 
 def setup_logger():
 
-    project_dir = Path(_file_).resolve().parent.parent
+    project_dir = Path(__file__).resolve().parent.parent
     log_dir = project_dir / "logs"
 
     log_dir.mkdir(exist_ok=True)

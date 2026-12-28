@@ -1,55 +1,43 @@
-import os
-import sys
-from datetime import datetime
+from modules.hash_tool import hash_generator
+from modules.password_analyzer import analyze_password
+from modules.network_scanner import network_scanner
+from modules.port_scanner import port_scanner
+from modules.web_checker import check_headers
+from modules.report_generator import generate_report
+from modules.logger import setup_logger
 
-VERSION = "1.0"
+def main():
+    logger = setup_logger()
 
-def banner():
-    print("=" * 55)
-    print("                  MANTIX")
-    print("        ADVANCED CYBER SECURITY TOOLKIT")
-    print("=" * 55)
-    print(f" Version : {VERSION}")
-    print(f" Date    : {datetime.now().strftime('%d-%m-%Y')}")
-    print("=" * 55)
-
-def main_menu():
     while True:
-        os.system("clear")
-        banner()
+        print("\n========== MANTIX ==========")
+        print("1. Network Scanner")
+        print("2. Port Scanner")
+        print("3. Hash Generator")
+        print("4. Password Analyzer")
+        print("5. Web Security Checker")
+        print("6. Report Generator")
+        print("7. Exit")
 
-        print("\n[1] Network Scanner")
-        print("[2] Port Scanner")
-        print("[3] Hash Generator")
-        print("[4] Password Analyzer")
-        print("[5] Web Security Checker")
-        print("[6] Exit")
-
-        choice = input("\nMANTIX > Select Option: ")
+        choice = input("\nEnter your choice: ")
 
         if choice == "1":
-            print("\nNetwork Scanner module is under development.")
-
+            network_scanner()
         elif choice == "2":
-            print("\nPort Scanner module is under development.")
-
+            port_scanner()
         elif choice == "3":
-            print("\nHash Generator module is under development.")
-
+            hash_generator()
         elif choice == "4":
-            print("\nPassword Analyzer module is under development.")
-
+            analyze_password()
         elif choice == "5":
-            print("\nWeb Security Checker module is under development.")
-
+            check_headers()
         elif choice == "6":
-            print("\nThank you for using MANTIX!")
-            sys.exit()
-
+            generate_report()
+        elif choice == "7":
+            print("Thank you for using MANTIX!")
+            break
         else:
-            print("\nInvalid option!")
-
-        input("\nPress Enter to continue...")
+            print("Invalid choice!")
 
 if _name_ == "_main_":
-    main_menu()
+    main()

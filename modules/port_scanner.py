@@ -14,7 +14,7 @@ def port_scanner():
 
     print("\nScanning Authorized Target:", target)
 
-    ports = [21, 22, 25, 53, 80, 110, 143, 443, 445, 3306, 8080]
+    ports = range(1, 65536)
 
     for port in ports:
 

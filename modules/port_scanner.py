@@ -29,8 +29,6 @@ def port_scanner():
 
         if result == 0:
             print(f"[+] Port {port} is OPEN")
-        else:
-            print(f"[-] Port {port} is CLOSED or FILTERED")
 
         sock.close()
 

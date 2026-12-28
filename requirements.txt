@@ -1,0 +1,2 @@
+# MANTIX currently uses Python standard library.
+# No external packages required.

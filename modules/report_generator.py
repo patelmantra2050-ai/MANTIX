@@ -61,5 +61,6 @@ Version: 1.0
     print("[+] File:", report_path)
 
 
-if _name_ == "_main_":
+if __name__ == "__main__":
+
     generate_report()
